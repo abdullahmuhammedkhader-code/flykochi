@@ -1,0 +1,128 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    font-family: 'Outfit', sans-serif; 
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+
+.custom-navbar {
+    background: rgba(49, 84, 148, 0.95) !important;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 2px 20px rgba(12, 172, 170, 0.2);
+}
+.navitem {
+    color: #fff !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.navitem:hover, .navitem.active {
+    color: #0CACAA !important;
+    transform: translateY(-2px);
+}
+.login-btn {
+    background: linear-gradient(135deg, #0CACAA 0%, #08265C 100%);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.login-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(12,172,170,0.4); }
+
+
+.hero-about {
+    background: linear-gradient(135deg, #08265C 0%, #00d4ff 50%, #0CACAA 100%);
+    color: white;
+    padding-top: 100px;
+}
+.hero-title {
+    background: linear-gradient(135deg, #fff 0%, #f0f8ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.hero-subtitle { color: rgba(255,255,255,0.95); }
+
+
+.section-title {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #08265C, #0CACAA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: white;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 2rem;
+}
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #0CACAA, #08265C);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.stat-label { font-size: 1.1rem; color: #666; }
+
+.mission-card {
+    background: rgba(255,255,255,0.95);
+    border: 1px solid rgba(12,172,170,0.2);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+.mission-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(12,172,170,0.15);
+}
+.mission-icon svg { stroke-width: 2; }
+
+.team-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+.team-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+.team-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.team-info {
+    padding: 2rem;
+    text-align: center;
+}
+.team-role { color: #0CACAA; font-weight: 600; }
+
+.bg-gradient-team {
+    background: linear-gradient(135deg, #08265C 0%, #0CACAA 100%);
+}
+
+
+@media (max-width: 768px) {
+    .hero-title { font-size: 2.5rem !important; }
+    .section-title { font-size: 2rem !important; }
+    .navbar-nav .nav-link { font-size: 1rem; }
+}
+
+.btn-custom {
+    background: linear-gradient(135deg, #fff 0%, #f0f8ff 100%);
+    border: 2px solid rgba(255,255,255,0.3);
+    color: #08265C !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-custom:hover {
+    background: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255,255,255,0.4);
+    border-color: rgba(255,255,255,0.5);
+}

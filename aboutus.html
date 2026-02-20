@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Fly Kochi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <!-- Navbar (same as homepage) -->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img width="95px" height="70px" src="./Fly_Kochi-removebg-preview.png" alt="Fly Kochi">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link navitem" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link navitem active" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link navitem" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link navitem" href="#contact">Contact</a></li>
+                </ul>
+                <a href="index.html" class="login-btn text-dark text-decoration-none">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero About Section -->
+    <section class="hero-about">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title display-3 fw-bold mb-4">About Fly Kochi</h1>
+                    <p class="hero-subtitle fs-4 mb-5 pb-4">
+                        Kerala's premier airline connecting you to the world with comfort, affordability, and Kerala hospitality.
+                    </p>
+                    <a href="#our-story" class="btn btn-custom rounded-pill px-5 py-3 fs-5 fw-bold">
+                        Our Story
+                        <svg class="ms-2" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="9,18 15,12 9,6"></polyline>
+                        </svg>
+                    </a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="about-image">
+                        <img src="./Hero Image.jpg" alt="Fly Kochi Airplane" class="img-fluid rounded-5 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="our-story" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?w=500&h=400&fit=crop" alt="Kochi Airport" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-lg-7">
+                    <h2 class="section-title fw-bold mb-4 ">Our Story</h2>
+                    <p class="lead mb-4">
+                        Founded in 2025 from the heart of Kerala, Fly Kochi was born from a simple vision: make world-class air travel accessible to every Keralite.
+                    </p>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="stat-item">
+                                <h3 class="stat-number">50+</h3>
+                                <p class="stat-label">Daily Flights</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="stat-item">
+                                <h3 class="stat-number">10</h3>
+                                <p class="stat-label">Destinations</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-muted">
+                        From Kochi to Mumbai, Dubai, and beyond - we're proudly carrying Kerala's warmth to the world.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Vision -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title fw-bold mb-5">Our Promise</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="mission-card text-center p-5 rounded-4 h-100">
+                        <div class="mission-icon mb-4">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#0CACAA">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                            </svg>
+                        </div>
+                        <h3 class="fw-bold mb-3">Affordable Excellence</h3>
+                        <p class="lead">World-class service at Kerala prices. No compromises on comfort or safety.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="mission-card text-center p-5 rounded-4 h-100">
+                        <div class="mission-icon mb-4">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#08265C">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22,4 12,14.01 9,11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="fw-bold mb-3">Kerala Hospitality</h3>
+                        <p class="lead">Every journey feels like coming home, with our signature Kerala warmth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-5 bg-gradient-team">
+        <div class="container">
+            <h2 class="text-center section-title fw-bold mb-5 text-light">Meet Our Founders</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop" alt="CEO">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="fw-bold">Abdullah Khader</h4>
+                            <p class="team-role">Founder & CEO</p>
+                            <p class="text-muted">"Bringing Kochi to the world skies"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop" alt="COO">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="fw-bold">Ravi Nair</h4>
+                            <p class="team-role">COO & Operations</p>
+                            <p class="text-muted">"Safety first, always"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop" alt="CTO">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="fw-bold">Priya Menon</h4>
+                            <p class="team-role">CTO & Technology</p>
+                            <p class="text-muted">"Innovation at 30,000 feet"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="display-5 fw-bold mb-4">Ready to Fly with Us?</h2>
+            <p class="lead mb-5">Book your first Fly Kochi journey today</p>
+            <a href="index.html" class="btn btn-light btn-lg rounded-pill px-5 py-3 fs-5 fw-bold">
+                Book Now
+            </a>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
